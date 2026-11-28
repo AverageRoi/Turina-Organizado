@@ -1,7 +1,6 @@
 +++
 title = "El instituto, de verde."
 date = 2026-11-23
-author = "Turina xLa Pública"
 description = "Hoy el instituto se ha vestido con los colores de la educación pública para dar comienzo a la séptima semana de huelga indefinida."
 image = "images/cintas_verdes.jpg"
 tags = ["huelga-indefinida", "educacion-publica", "censura"]
@@ -9,7 +8,7 @@ tags = ["huelga-indefinida", "educacion-publica", "censura"]
 
 ## Ante su censura, organización. Ante su despotismo, verde esperanza.
 
-**La consejera trata de censurarnos**, tal y como puedes leer en [este artículo de nuestro blog](/blog/censura.md) pero no nos vamos a quedar de brazos cruzados.
+**La consejera trata de censurarnos**, tal y como puedes leer en [este artículo de nuestro blog](/blog/censura/) pero no nos vamos a quedar de brazos cruzados.
 
 Puede que nuestros profes tengan ahora más difícil hablar, por eso mismo debemos ser el alumnado quienes, como hoy, llenemos el instituto de verde y reivindiquemos que nuestro centro también lucha por la educación pública. Por ello, alumnos/as del instituto hoy han dejado su lazo verde y colocado pegatinas en la fachada del instituto. 
 

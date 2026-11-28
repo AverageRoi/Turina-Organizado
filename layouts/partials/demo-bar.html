@@ -19,15 +19,15 @@
   /* Reserve space so the fixed demo bar never covers the footer credit. */
   .g-footer__bottom { padding-bottom: 72px; }
 </style>
-<nav class="g-demobar" aria-label="Theme demos">
+<nav class="g-demobar" aria-label="Ejemplos del tema">
   <a href="#" data-demo-home><i class="fa-solid fa-star" aria-hidden="true"></i>Popular</a>
-  <span class="g-demobar__label">Demo</span>
+  <span class="g-demobar__label">Ejemplo</span>
   {{ range .links }}
     <a href="#" data-demo="{{ .slug }}" class="{{ if eq .slug $.Site.Params.demoBar.current }}is-current{{ end }}">
       <i class="{{ .icon }}" aria-hidden="true"></i>{{ .label }}
     </a>
   {{ end }}
-  {{ with .repo }}<a href="{{ . }}" rel="noopener" target="_blank"><i class="fa-brands fa-github" aria-hidden="true"></i>Source</a>{{ end }}
+  {{ with .repo }}<a href="{{ . }}" rel="noopener" target="_blank"><i class="fa-brands fa-github" aria-hidden="true"></i>Código fuente</a>{{ end }}
 </nav>
 <script>
   (function () {

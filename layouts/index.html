@@ -4,8 +4,6 @@
 {{- $upcoming := where $allEvents "Date" ">=" now -}}
 {{- $upcoming = sort $upcoming "Date" "asc" -}}
 {{- $posts := first 3 (where site.RegularPages "Section" "blog") -}}
-{{- $teamSec := partial "section.html" "team" -}}
-{{- $orgs := where site.RegularPages "Section" $teamSec -}}
 {{- $chat := "" -}}{{- with site.Params.community -}}{{ $chat = .chat }}{{- end -}}
 
 {{- with $hero }}
@@ -36,6 +34,25 @@
   </div>
 </section>
 {{ end }}
+
+{{/* Las propuestas se consultan en la misma API que el tablón. */}}
+{{ $ideasCSS := resources.Get "css/ideas.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $ideasCSS.RelPermalink }}" integrity="{{ $ideasCSS.Data.Integrity }}">
+<section class="g-section g-bg-white" aria-labelledby="home-ideas-title">
+  <div class="g-container g-ideas g-ideas--home" data-ideas data-limit="3" data-endpoint="{{ "api/ideas" | relURL }}">
+    <div class="g-ideas__toolbar">
+      <div><span class="g-eyebrow">Tu voz cuenta</span><h2 id="home-ideas-title">Ideas de la comunidad</h2><p>Estas son las propuestas con más apoyos. ¿Cuál te gustaría hacer realidad?</p></div>
+      <a class="g-btn g-btn--outline" href="{{ "ideas/" | relURL }}">Ver todas y proponer</a>
+    </div>
+    <p class="g-ideas__privacy">Al apoyar se crea una cookie técnica para recordar tu voto. <a href="{{ "privacidad/" | relURL }}">Privacidad y cookies</a>.</p>
+    <noscript><p>Activa JavaScript para ver las propuestas y votar.</p></noscript>
+    <p class="g-ideas__status" data-ideas-status role="status" aria-live="polite">Cargando ideas…</p>
+    <button class="g-btn g-btn--outline" type="button" data-ideas-retry hidden>Volver a cargar</button>
+    <div class="g-ideas__preview" data-ideas-list aria-busy="true"></div>
+  </div>
+</section>
+{{ $ideasJS := resources.Get "js/ideas.js" | minify | fingerprint }}
+<script src="{{ $ideasJS.RelPermalink }}" integrity="{{ $ideasJS.Data.Integrity }}" defer></script>
 
 {{- with .Params.features }}
 <section class="g-bg-white g-section">
@@ -107,25 +124,6 @@
 </section>
 {{ end }}
 
-{{- with $orgs }}
-{{- $team := $.Params.team -}}
-<section class="g-bg-tertiary g-section">
-  <div class="g-container">
-    <div class="g-section-head g-section-head--center">
-      <span class="g-eyebrow">{{ with $team }}{{ .eyebrow | default "The team" }}{{ else }}The team{{ end }}</span>
-      <h2>{{ with $team }}{{ .title | default "Meet the organizers" }}{{ else }}Meet the organizers{{ end }}</h2>
-      <p class="g-lead">{{ with $team }}{{ .lead | default "The volunteers who make every meetup happen." }}{{ else }}The volunteers who make every meetup happen.{{ end }}</p>
-    </div>
-    <div class="g-grid-3" style="margin-top:var(--space-5)">
-      {{ range first 3 . }}{{ partial "organizer-card.html" . }}{{ end }}
-    </div>
-    <div class="g-row" style="justify-content:center;margin-top:var(--space-4)">
-      <a class="g-btn g-btn--outline" href="{{ (print $teamSec "/") | relLangURL }}">{{ with $team }}{{ .cta | default "All organizers" }}{{ else }}All organizers{{ end }}</a>
-    </div>
-  </div>
-</section>
-{{ end }}
-
 {{- with .Params.testimonials }}
 <section class="g-bg-white g-section">
   <div class="g-container">
@@ -154,7 +152,7 @@
 {{- with .Params.getInvolved }}
 <section class="g-bg-wash g-section">
   <div class="g-container" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem">
-    <span class="g-eyebrow">{{ .eyebrow | default "Community" }}</span>
+    <span class="g-eyebrow">{{ .eyebrow | default "Comunidad" }}</span>
     <h2 style="margin:0;max-width:40rem">{{ .title }}</h2>
     {{ with .lead }}<p style="margin:0;color:var(--ink-700);max-width:38rem">{{ . }}</p>{{ end }}
     <div class="g-row" style="justify-content:center">

@@ -1,0 +1,7 @@
+# Comprobar las actualizaciones del respaldo y del calendario en ambos alojamientos.
+/sw.js
+  Cache-Control: no-cache
+
+/events/calendar.ics
+  Content-Type: text/calendar; charset=utf-8
+  Cache-Control: no-cache

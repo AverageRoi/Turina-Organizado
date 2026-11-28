@@ -1,36 +1,36 @@
 +++
-title = "Code of Conduct"
-eyebrow = "Code of Conduct"
-lead = "Everyone is welcome, and everyone is safe. This applies to all our events, online spaces and channels."
+title = "Código de conducta"
+eyebrow = "Convivencia"
+lead = "Todas las personas son bienvenidas y deben sentirse seguras. Este código se aplica a todos nuestros eventos, espacios en línea y canales."
 +++
 
-## The short version
+## En pocas palabras
 
-Be kind. Be respectful. Assume good faith. Rocky Cove Aquarium Club is a community of people with a wide range of backgrounds and experience, and we're here to enjoy this together. Harassment and exclusionary behaviour are never acceptable.
+Sé amable y respetuoso. Actúa con buena fe y presupón la buena intención de los demás. Turina Organizado reúne a estudiantes con distintas experiencias para defender la educación pública y los derechos del alumnado. El acoso y las conductas excluyentes no son aceptables.
 
-## Expected behaviour
+## Comportamiento esperado
 
-- Be welcoming, friendly and patient, especially with newcomers.
-- Be considerate in your speech and actions, and respectful of differing viewpoints.
-- Assume the person you're talking to knows things you don't, and vice versa.
-- Give others space and time to speak; make room for quieter voices.
+- Acoge a los demás con amabilidad y paciencia, especialmente a quienes llegan por primera vez.
+- Actúa y exprésate con consideración, respetando los distintos puntos de vista.
+- Ten presente que la persona con la que hablas sabe cosas que tú no sabes, y viceversa.
+- Deja espacio y tiempo para que otras personas hablen, también las más reservadas.
 
-## Unacceptable behaviour
+## Comportamiento inaceptable
 
-- Harassment, intimidation, or discrimination in any form.
-- Offensive comments related to gender, gender identity, sexual orientation, disability, physical appearance, race, ethnicity, religion or experience level.
-- Unwelcome sexual attention, or deliberate intimidation, stalking or following.
-- Sustained disruption of sessions or other events.
-- Photographing or recording someone without their consent.
+- Acoso, intimidación o discriminación de cualquier tipo.
+- Comentarios ofensivos sobre género, identidad de género, orientación sexual, discapacidad, aspecto físico, raza, origen étnico, religión o nivel de experiencia.
+- Atención sexual no deseada, intimidación deliberada, acecho o seguimiento.
+- Interrupciones continuadas de las sesiones o de otros eventos.
+- Fotografiar o grabar a alguien sin su consentimiento.
 
-{{% callout tone="warn" title="Reporting" %}}
-If you experience or witness behaviour that makes you feel unsafe, tell any organizer at the event, or email **hello@example.com**. Reports are taken seriously and handled with discretion, and we will always protect the privacy of the person reporting.
+{{% callout tone="warn" title="Comunicación de incidentes" %}}
+Si sufres o presencias una conducta que te hace sentir inseguro, avisa a una persona de la organización del evento o escribe a <a href="mailto:representacionalumnosturina@gmail.com" style="overflow-wrap:anywhere">representacionalumnosturina@gmail.com</a>. Nos tomamos los avisos en serio, los tratamos con discreción y protegemos la privacidad de quien informa.
 {{% /callout %}}
 
-## Consequences
+## Consecuencias
 
-Organizers may take any action they deem appropriate, up to and including warning the person, asking them to leave the event, or barring them from future events. Organizers have full authority to protect the safety and comfort of the community.
+La organización podrá adoptar las medidas que considere oportunas, como advertir a la persona implicada, pedirle que abandone el evento o impedir su asistencia a futuros encuentros. La organización tiene autoridad para proteger la seguridad y el bienestar de la comunidad.
 
 ---
 
-*This Code of Conduct is adapted from the [Django Code of Conduct](https://www.djangoproject.com/conduct/) (CC-BY 3.0) and the [Geek Feminism anti-harassment policy template](https://geekfeminism.fandom.com/wiki/Community_anti-harassment/Policy) (CC0). Adapt it to your community, it's part of the theme's example content.*
+*Este código de conducta es una adaptación del [código de conducta de Django](https://www.djangoproject.com/conduct/) (CC-BY 3.0) y de la [plantilla de política contra el acoso de Geek Feminism](https://geekfeminism.fandom.com/wiki/Community_anti-harassment/Policy) (CC0).*

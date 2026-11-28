@@ -9,15 +9,15 @@
 {{ with site.Params.description }}
 {{ . }}
 {{ end }}
-{{ if $next }}Next event: {{ $next.Title }} on {{ $next.Date | time.Format ":date_full" }}{{ with $next.Params.time }}, {{ . }}{{ end }} ({{ $next.Permalink }}){{ else }}No upcoming events are scheduled right now.{{ end }}
+{{ if $next }}Próximo evento: {{ $next.Title }} el {{ $next.Date | time.Format ":date_full" }}{{ with $next.Params.time }}, {{ . }}{{ end }} ({{ $next.Permalink }}){{ else }}No hay próximos eventos programados.{{ end }}
 {{ with $chat }}
-Join the community chat: {{ .url }}
+Únete al chat de la comunidad: {{ .url }}
 {{ end }}
-## Links
-{{ with site.GetPage "/start" }}Start here (newcomers): {{ .Permalink }}
-{{ end }}{{- with site.GetPage "/about" }}Sobre Nosotros and FAQ: {{ .Permalink }}
-{{ end }}Events: {{ (site.GetPage "/events").Permalink }}
-Calendar feed (iCalendar): {{ "events/calendar.ics" | absURL }}
-{{ with site.GetPage "/talks" }}Talk archive: {{ .Permalink }}
+## Enlaces
+{{ with site.GetPage "/start" }}Empieza aquí (nuevos participantes): {{ .Permalink }}
+{{ end }}{{- with site.GetPage "/about" }}Sobre nosotros y preguntas frecuentes: {{ .Permalink }}
+{{ end }}Eventos: {{ (site.GetPage "/events").Permalink }}
+Suscripción al calendario (iCalendar): {{ "events/calendar.ics" | absURL }}
+{{ with site.GetPage "/talks" }}Archivo de charlas: {{ .Permalink }}
 {{ end }}
-Built with the Popular theme.
+Creado con el tema Popular.

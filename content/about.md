@@ -1,19 +1,31 @@
 +++
-title = "Sobre Nosotros"
-eyebrow = ""
-lead = "Una organización de activismo estudiantil."
+title = "Sobre nosotros"
+eyebrow = "Turina Organizado"
+lead = "Organización estudiantil del IES Joaquín Turina en defensa de la educación pública y los derechos del alumnado."
 +++
 
-Rocky Cove Aquarium Club brings together aquarium keepers of every kind, freshwater, saltwater, planted, brackish, and the ones still cycling their first tank. We meet monthly to share what we're keeping, learn from each other, and trade the occasional bag of shrimp.
+## Quiénes somos
 
-No experience necessary. Some of our favourite meetings have been carried by a member's very first betta setup.
+**Turina Organizado, también conocido como Turina xLa Pública, es una iniciativa de organización estudiantil del IES Joaquín Turina.** Nacimos durante la huelga educativa de mayo de 2024, cuando comenzamos a reunirnos en asambleas y a organizar movilizaciones en defensa de la educación pública.
 
-{{% callout tone="info" title="This is a Hugo demo site" %}}
-Rocky Cove Aquarium Club is a fictional community, made up to demonstrate the **Popular** Hugo theme. Replace this content with your own, every page here is an editable example.
-{{% /callout %}}
+Queremos que el alumnado tenga voz y capacidad de actuar sobre lo que ocurre en su centro. Compartimos la defensa de la educación pública con docentes, familias y el resto de la comunidad educativa.
 
-## Land acknowledgement
+## Qué defendemos
 
-Add your community's land acknowledgement or welcome statement here, this demo keeps it as a placeholder.
+Defendemos una educación pública y de calidad, frente a los recortes y la falta de financiación. Nuestro programa también recoge la igualdad de oportunidades, el feminismo, el acceso a la vivienda y la atención pública a la salud mental como cuestiones que afectan a la vida y los derechos del estudiantado.
 
-{{< button url="https://example.com/rsvp" label="RSVP" icon="fa-solid fa-calendar" >}}
+Nos organizamos para hacer visibles estas reivindicaciones mediante asambleas, campañas y movilizaciones. Puedes conocer nuestras posiciones y propuestas en el [programa de la asamblea](/handbook/), que está en revisión, y seguir nuestras acciones en el [blog](/blog/).
+
+## Cómo nos organizamos
+
+La asamblea es nuestro espacio de debate, propuestas y decisiones. Buscamos consensos y tomamos las decisiones mediante votaciones por mayoría simple. Repartimos tareas y responsabilidades para llevar a la práctica lo acordado.
+
+Cualquier alumno o alumna del centro puede incorporarse a la asamblea manifestándolo durante una reunión. No pertenecemos al Sindicato de Estudiantes ni estamos afiliados a ninguna militancia política particular, tal como recoge nuestro programa.
+
+## Participa
+
+Puedes acercarte a una asamblea, colaborar en las acciones o aportar propuestas. Consulta el [calendario](/events/) para conocer las próximas convocatorias y el [tablón de ideas](/ideas/) para compartir mejoras para el instituto y apoyar las de tus compañeros y compañeras.
+
+Si tienes dudas o quieres colaborar, encontrarás nuestro contacto en la página de participación.
+
+{{< button url="/get-involved/" label="Únete a la asamblea" icon="fa-solid fa-users-line" >}}

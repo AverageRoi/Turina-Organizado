@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "note": "Single source of truth for the setup wizard: read by the Layer-0 worksheet (site.Data / import), scripts/setup.py, and the AGENTS.md interview. Prompt/help strings are the future i18n surface. Keep ids unique; every 'config' question needs both targets; every content_target must have a template.",
+  "note": "Preguntas del asistente de configuración. Conserva los identificadores únicos y las referencias técnicas de destino.",
   "questions": [
     {
       "id": "community_name",
       "layer": "config",
-      "prompt": "What is your community called?",
-      "help": "Used as the site title and woven into the code-of-conduct and start-here pages.",
+      "prompt": "¿Cómo se llama tu comunidad?",
+      "help": "Se utiliza como título de la web y en las páginas de bienvenida y código de conducta.",
       "type": "string",
       "target": {
         "hugo": "title",
@@ -20,8 +20,8 @@
     {
       "id": "tagline",
       "layer": "config",
-      "prompt": "A one-line tagline for your community?",
-      "help": "One warm sentence: who it is for and that newcomers are welcome.",
+      "prompt": "¿Cuál es el lema de tu comunidad?",
+      "help": "Una frase cercana que explique a quién se dirige y dé la bienvenida a nuevas personas.",
       "type": "string",
       "target": {
         "hugo": "params.tagline",
@@ -35,8 +35,8 @@
     {
       "id": "repo_home",
       "layer": "decision",
-      "prompt": "Where will the site's repository live?",
-      "help": "Prefer a shared community org over a personal account, so the site outlives any one organizer's access. Recorded only, this writes no config.",
+      "prompt": "¿Dónde se alojará el repositorio de la web?",
+      "help": "Es preferible una organización compartida a una cuenta personal. Esta respuesta no modifica la configuración.",
       "type": "string",
       "target": null,
       "content_target": null,
@@ -47,8 +47,8 @@
     {
       "id": "base_url",
       "layer": "config",
-      "prompt": "What URL will the site be deployed at?",
-      "help": "Deploying to GitHub Pages under a subpath (e.g. /my-club/)? Include it, the theme handles subpaths.",
+      "prompt": "¿En qué URL se publicará la web?",
+      "help": "Si utilizas una subruta en GitHub Pages, como /mi-grupo/, inclúyela. El tema admite subrutas.",
       "type": "url",
       "target": {
         "hugo": "baseURL",
@@ -62,8 +62,8 @@
     {
       "id": "logo",
       "layer": "config",
-      "prompt": "Path to your logo image?",
-      "help": "A root-absolute path like /images/logo.png. 'Text-only for now' is a fine answer, skip it and the wordmark shows.",
+      "prompt": "¿Cuál es la ruta de la imagen del logotipo?",
+      "help": "Usa una ruta como /images/logo.png. Puedes omitirla para mostrar únicamente el nombre.",
       "type": "string",
       "target": {
         "hugo": "params.logo",
@@ -77,8 +77,8 @@
     {
       "id": "brand_primary",
       "layer": "config",
-      "prompt": "A brand colour for the site? (hex, like #fa023c)",
-      "help": "One colour is enough: the theme derives badges, tags, hovers and link states from it. Skip it and you get the default palette, which is one line to change later.",
+      "prompt": "¿Qué color principal utilizará la web? (hexadecimal, como #fa023c)",
+      "help": "El tema adapta las etiquetas, los enlaces y sus estados a este color. Si lo omites, se conserva la paleta predeterminada.",
       "type": "color",
       "target": {
         "hugo": "params.brand.primary",
@@ -92,8 +92,8 @@
     {
       "id": "coc_choice",
       "layer": "decision",
-      "prompt": "Which code of conduct will you adopt?",
-      "help": "Adopt an established one rather than writing your own. The Contributor Covenant is common; Python-adjacent groups often use the PSF Code of Conduct. Recorded only.",
+      "prompt": "¿Qué código de conducta vais a adoptar?",
+      "help": "Puedes partir de uno establecido, como Contributor Covenant o el de la PSF. Esta respuesta solo se registra.",
       "type": "string",
       "target": null,
       "content_target": null,
@@ -104,8 +104,8 @@
     {
       "id": "coc_contact",
       "layer": "config",
-      "prompt": "Where do code-of-conduct reports go? (email)",
-      "help": "A code of conduct needs a named reporting contact, not just a page. A shared inbox is better than one person.",
+      "prompt": "¿A qué correo se enviarán los avisos sobre el código de conducta?",
+      "help": "Debe haber una dirección de contacto concreta. Es preferible un buzón compartido.",
       "type": "email",
       "target": {
         "hugo": "params.coc.contact",
@@ -119,8 +119,8 @@
     {
       "id": "rsvp_home",
       "layer": "config",
-      "prompt": "Where do people RSVP / register for events?",
-      "help": "A Meetup, Luma, or Eventbrite URL, or skip if you take RSVPs another way.",
+      "prompt": "¿Dónde se inscribe la gente en los eventos?",
+      "help": "Puedes indicar una URL de Meetup, Luma o Eventbrite, u omitirla si las inscripciones se gestionan de otra forma.",
       "type": "url",
       "target": {
         "hugo": "params.cta.url",
@@ -134,8 +134,8 @@
     {
       "id": "chat",
       "layer": "config",
-      "prompt": "A link to your community chat? (Discord, Slack, Matrix, Zulip)",
-      "help": "The community lives in chat between events. Set this and a 'Join the chat' button appears in the hero and footer.",
+      "prompt": "¿Cuál es el enlace al chat de la comunidad? (Discord, Slack, Matrix, Zulip)",
+      "help": "Al indicarlo, aparecerá un botón para unirse al chat en la cabecera principal y en el pie.",
       "type": "url",
       "target": {
         "hugo": "params.community.chat",
@@ -149,8 +149,8 @@
     {
       "id": "social",
       "layer": "config",
-      "prompt": "Add a social link (label + URL)? Repeat for each.",
-      "help": "Instagram, Mastodon, an email, whatever your community actually uses. Skippable, and repeatable.",
+      "prompt": "¿Quieres añadir un enlace social? (nombre y URL)",
+      "help": "Instagram, Mastodon, correo u otro canal de la comunidad. Puedes omitirlo o repetirlo para añadir más.",
       "type": "string",
       "target": {
         "hugo": "params.social",
@@ -164,8 +164,8 @@
     {
       "id": "speakers_invite",
       "layer": "config",
-      "prompt": "Invite people to speak? (adds a 'Your name here?' card to the speakers list)",
-      "help": "Turn on if you run talks and want to recruit speakers. Off by default.",
+      "prompt": "¿Quieres invitar a otras personas a dar charlas?",
+      "help": "Añade una tarjeta de invitación a la lista de ponentes. Está desactivada de forma predeterminada.",
       "type": "bool",
       "target": {
         "hugo": "params.speakers.invite",

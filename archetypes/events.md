@@ -1,40 +1,39 @@
 +++
 title = "{{ replace .Name "-" " " | title }}"
-# The event's date & time. Upcoming vs past is decided by this.
+# Fecha del evento; determina si aparece como próximo o pasado.
 date = {{ .Date }}
 description = ""
 image = ""
 tags = []
 
-time = "6:00 – 8:30 PM"
+# Hora local de Madrid: el calendario utiliza tanto el inicio como el final.
+time = "18:00 – 20:30"
 
-# Venue: either reference a venue page (content/venues/<slug>.md) to inherit
-# its name, address and arrival notes…
+# Referencia a un espacio en content/venues/<slug>.md para usar su nombre,
+# dirección e indicaciones de llegada…
 venueRef = ""
-# …or fill the flat fields for a one-off venue. Leave both empty (or set
-# venueWanted = true) to show the "Venue wanted" badge.
+# …o rellena estos campos para un espacio puntual. Déjalos vacíos (o usa
+# venueWanted = true) para indicar que se busca un espacio.
 venue = ""
 address = ""
 
-# Check-in instructions, e.g. "Bring your registration email (print or phone)
-# and photo ID."
+# Instrucciones de entrada, por ejemplo: «Trae el correo de inscripción».
 checkin = ""
-# Venue-specific arrival notes, e.g. "Buzz 204 at the side door; elevator to
-# level 2." Overrides the venue page's own notes when both exist.
+# Indicaciones de llegada específicas del evento. Sustituyen a las del espacio.
 venueNotes = ""
 
-# Speakers: reference speaker pages (content/speakers/<slug>.md) for full
-# profile cards, or use the plain `speaker` string for a one-liner.
+# Usa referencias a content/speakers/<slug>.md para mostrar fichas de ponentes,
+# o el campo speaker para mostrar solo una línea de texto.
 speakers = []
 speaker = ""
 
-rsvp = "https://example.com/rsvp"
+rsvp = ""
 
-# Still being planned: shows a "Planning" badge instead of "Confirmed", and
-# hides the RSVP button until you remove this, even with `rsvp` filled in.
+# Durante la preparación: muestra «En preparación» y oculta la inscripción,
+# aunque el campo rsvp esté rellenado.
 # planning = true
 
 draft = true
 +++
 
-Describe the event here.
+Describe aquí el evento.

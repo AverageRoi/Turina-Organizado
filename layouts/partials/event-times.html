@@ -1,0 +1,29 @@
+{{- /* Horas locales del evento, compartidas por el calendario y los datos estructurados. */ -}}
+{{- $zone := site.Params.events.timeZone | default "Europe/Madrid" -}}
+{{- $date := .Date.Format "2006-01-02" -}}
+{{- $raw := trim (.Params.time | default "") " " -}}
+{{- $parts := split (replaceRE `\s*[–—-]\s*|\s+a\s+` "|" $raw) "|" -}}
+{{- $startHM := partial "parse-time.html" (index $parts 0) -}}
+{{- $result := dict "date" $date -}}
+{{- if $startHM -}}
+  {{- $start := time.AsTime (printf "%sT%s:00" $date $startHM) $zone -}}
+  {{- if ne ($start.Format "15:04") $startHM }}{{ errorf "Hora inexistente por cambio horario en %s: %s" .Path $raw }}{{ end -}}
+  {{- $duration := site.Params.events.defaultDurationMinutes | default 120 -}}
+  {{- $end := $start.Add (time.ParseDuration (printf "%dm" (int $duration))) -}}
+  {{- if gt (len $parts) 1 -}}
+    {{- $endRaw := trim (index $parts 1) " " -}}
+    {{- $endHM := partial "parse-time.html" $endRaw -}}
+    {{- if or (ne (len $parts) 2) (not $endHM) (not (findRE `(?i)^\d{1,2}:\d{2}\s*(am|pm)?$` $endRaw)) -}}
+      {{- errorf "Hora final inválida en %s: %s. Usa 18:00 – 20:30." .Path $raw -}}
+    {{- else -}}
+      {{- $endDate := $date -}}
+      {{- if le $endHM $startHM }}{{ $endDate = ($start.AddDate 0 0 1).Format "2006-01-02" }}{{ end -}}
+      {{- $end = time.AsTime (printf "%sT%s:00" $endDate $endHM) $zone -}}
+      {{- if ne ($end.Format "15:04") $endHM }}{{ errorf "Hora final inexistente por cambio horario en %s: %s" .Path $raw }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $result = merge $result (dict "start" $start "end" $end) -}}
+{{- else if gt (len $parts) 1 -}}
+  {{- errorf "Hora inicial inválida en %s: %s. Usa 18:00 – 20:30." .Path $raw -}}
+{{- end -}}
+{{- return $result -}}

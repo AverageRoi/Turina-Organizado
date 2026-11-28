@@ -1,0 +1,13 @@
+# Secretos y archivos locales de Netlify.
+.env
+.env.*
+!.env.example
+.netlify/
+
+# Secretos y archivos locales de Cloudflare.
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Salida generada por Hugo; se reconstruye al desplegar.
+/public/

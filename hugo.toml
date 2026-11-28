@@ -1,15 +1,12 @@
-baseURL = "https://example.com/"
+baseURL = "https://turinaxlapublica.org/"
 enableRobotsTXT = true
+defaultContentLanguage = "es"
+locale = "es-ES"
 title = "Turina Organizado"
-# A bare `hugo server` here cannot find the theme (it lives at the repo root,
-# not in themes/). Serve everything with scripts/serve-all.sh, or run:
-#   hugo server --source <this dir> --themesDir <repo parent> --theme hugo-theme-popular
-
-# Events use real future dates; without this Hugo treats a future date as the
-# publish date and silently drops upcoming events from the build.
+# Los eventos futuros deben aparecer en el calendario.
 buildFuture = true
 
-# Small page size so the demo shows the theme's list pagination.
+# Número de elementos por página.
 [pagination]
   pagerSize = 3
 
@@ -28,11 +25,6 @@ buildFuture = true
   parent = "Información"
   url = "/about/"
   weight = 10
-[[menu.main]]
-  name = "Organizers"
-  parent = "Información"
-  url = "/organizers/"
-  weight = 20
 [[menu.main]]
   name = "Blog"
   url = "/blog/"
@@ -56,6 +48,16 @@ buildFuture = true
   ogImage = "images/hero.png"
   landAcknowledgement = "Bienvenido a la web del Turina Organizado"
 
+  [params.hosting]
+    primaryOrigin = "https://turinaxlapublica.org"
+    backupOrigin = "https://turinaxlapublica.netlify.app"
+    # Activar solo tras comprobar el respaldo y sus variables de producción.
+    enableFallback = false
+
+  [params.events]
+    timeZone = "Europe/Madrid"
+    defaultDurationMinutes = 120
+
   [params.brand]
     primary       = "#000000"
     primaryHover  = "#000000"
@@ -66,8 +68,8 @@ buildFuture = true
     surfaceWashSoft = "#000000"
 
   [params.cta]
-    label = "RSVP"
-    url   = "https://example.com/rsvp"
+    label = "Participa"
+    url   = "/get-involved/"
     icon  = "fa-solid fa-calendar"
 
   [params.notice]
@@ -79,14 +81,6 @@ buildFuture = true
     label = "Organízate"
 
   [[params.social]]
-    label = "Instagram"
-    icon  = "fa-brands fa-instagram"
-    url   = "https://example.com"
-  [[params.social]]
-    label = "Mastodon"
-    icon  = "fa-brands fa-mastodon"
-    url   = "https://example.com"
-  [[params.social]]
     label = "RSS"
     icon  = "fa-solid fa-rss"
     url   = "/blog/index.xml"
@@ -96,23 +90,22 @@ buildFuture = true
     url   = "mailto:representacionalumnosturina@gmail.com"
 
   [params.footer]
-    tagline = "Fish · Plants · Community, a Hugo demo site for the Popular theme"
-    [params.footer.credit]
-      label = "Popular. A Hugo theme by Mariatta."
-      url   = "https://popular.mariatta.ca/"
     [[params.footer.columns]]
-      title = "Community"
+      title = "Comunidad"
       [[params.footer.columns.links]]
-        label = "About us"
+        label = "Sobre nosotros"
         url = "/about/"
       [[params.footer.columns.links]]
         label = "Blog"
         url = "/blog/"
       [[params.footer.columns.links]]
-        label = "Code of Conduct"
+        label = "Código de conducta"
         url = "/code-of-conduct/"
+      [[params.footer.columns.links]]
+        label = "Política de Privacidad"
+        url = "/privacidad/"
     [[params.footer.columns]]
-      title = "Get involved"
+      title = "Participa"
       [[params.footer.columns.links]]
         label = "Contáctanos"
         url = "/get-involved/#contacta-con-nosotros"
@@ -120,15 +113,15 @@ buildFuture = true
         label = "Organízate"
         url = "/get-involved/#organízate-con-la-asamblea"
       [[params.footer.columns.links]]
-        label = "Organizers"
-        url = "/organizers/"
+        label = "Ideas de la comunidad"
+        url = "/ideas/"
     [[params.footer.columns]]
       title = "Turina xLa Pública"
       [[params.footer.columns.links]]
         label = "Programa"
         url = "/handbook/"
       [[params.footer.columns.links]]
-        label = "Meetup Runbooks"
+        label = "Guías de actividades"
         url = "/runbooks/"
 
 [mediaTypes."text/calendar"]

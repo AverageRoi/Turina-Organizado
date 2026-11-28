@@ -20,7 +20,7 @@
         if (on) done++;
       });
       if (countEl) {
-        countEl.textContent = done + "/" + items.length + " " + (document.body.getAttribute("data-checklist-done") || "done");
+        countEl.textContent = done + "/" + items.length + " " + (document.body.getAttribute("data-checklist-done") || "completadas");
         countEl.classList.toggle("is-complete", done === items.length && items.length > 0);
       }
     }

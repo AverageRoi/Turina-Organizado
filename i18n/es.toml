@@ -1,0 +1,241 @@
+# Textos de la interfaz en español. Las claves se conservan para las plantillas.
+
+[skipToContent]
+other = "Saltar al contenido"
+
+[primaryNav]
+other = "Navegación principal"
+
+[toggleMenu]
+other = "Abrir o cerrar el menú"
+
+[nextMeetup]
+other = "Próxima reunión"
+
+[venueTba]
+other = "Lugar por confirmar"
+
+[eventCancelled]
+other = "Cancelado"
+
+[rsvp]
+other = "Inscríbete"
+
+[rsvpExternal]
+other = "Participa"
+
+[allEvents]
+other = "Todos los eventos"
+[allSpeakers]
+other = "Todos los ponentes"
+
+[allVenues]
+other = "Todos los espacios"
+
+[allOrganizers]
+other = "Todos los organizadores"
+
+
+[comingUp]
+other = "Próximamente"
+
+[upcomingEvents]
+other = "Próximos eventos"
+
+[upcomingLead]
+other = "Reserva tu plaza con antelación; el aforo es limitado."
+
+[noUpcomingEvents]
+other = "Ahora mismo no hay próximos eventos. Síguenos para enterarte de las nuevas convocatorias."
+
+[lookingBack]
+other = "Recordamos"
+
+[pastEvents]
+other = "Eventos pasados"
+
+[venueWanted]
+other = "Buscamos un espacio"
+
+[eventPlanning]
+other = "En preparación"
+
+[confirmed]
+other = "Confirmado"
+
+[fromTheBlog]
+other = "Del blog"
+
+[latestFromCommunity]
+other = "Últimas noticias"
+
+[readTheBlog]
+other = "Leer el blog"
+
+[allPosts]
+other = "Todos los artículos"
+
+[filterLabel]
+other = "Filtrar:"
+
+[filterAll]
+other = "Todos"
+
+[subscribeRss]
+other = "Suscríbete por RSS"
+
+[subscribeCalendar]
+other = "Suscríbete al calendario"
+
+[subscribeGoogle]
+other = "Añadir a Google Calendar"
+
+[downloadCalendar]
+other = "Descargar .ics"
+
+[watchRecording]
+other = "Ver grabación"
+
+[viewSlides]
+other = "Ver diapositivas"
+
+[hasRecording]
+other = "Grabación disponible"
+
+[talks]
+other = "Charlas"
+
+[talksLead]
+other = "Las charlas de nuestros eventos anteriores, con grabaciones y diapositivas cuando están disponibles."
+
+[learnMore]
+other = "Más información"
+
+[joinChat]
+other = "Únete al chat"
+
+[speakerInviteTitle]
+other = "¿Tu nombre aquí?"
+
+[speakerInviteBody]
+other = "Siempre buscamos nuevas voces. Las charlas breves también son bienvenidas y te ayudaremos a prepararlas."
+
+[noPosts]
+other = "Todavía no hay artículos. Vuelve pronto."
+
+[ourSpeaker]
+other = "Nuestro ponente"
+
+[minRead]
+one = "Lectura de {{ .Count }} minuto"
+other = "Lectura de {{ .Count }} minutos"
+
+[authorsBy]
+other = "Por"
+
+[listSeparator]
+other = ", "
+
+[listSeparatorFinal]
+other = " y "
+
+[posts]
+other = "Artículos"
+
+[guest]
+other = "Invitado"
+
+[website]
+other = "Web"
+
+[checklist]
+other = "Lista de tareas"
+
+[copyCode]
+other = "Copiar código"
+
+[checklistDone]
+other = "completadas"
+
+[writtenBy]
+other = "Escrito por {{ . }}"
+
+[subscribeRssTitle]
+other = "Sigue las nuevas publicaciones en tu lector RSS"
+
+[eyebrowBlog]
+other = "Blog"
+
+[eyebrowEvents]
+other = "Eventos"
+
+[eyebrowAuthor]
+one = "Autor"
+other = "Autores"
+
+[eyebrowDocs]
+other = "Documentos"
+
+[eyebrowTag]
+other = "Etiqueta"
+
+[taggedCount]
+one = "{{ .Count }} artículo con esta etiqueta"
+other = "{{ .Count }} artículos con esta etiqueta"
+
+[speakers]
+other = "Ponentes"
+
+[eyebrowSpeaker]
+other = "Ponente"
+
+[eyebrowOrganizer]
+other = "Organización"
+
+[sessionsBy]
+other = "Sesiones de {{ . }}"
+
+[eyebrowVenue]
+other = "Espacio"
+
+[venueEvents]
+other = "Eventos celebrados aquí"
+
+[beforeYouArrive]
+other = "Antes de llegar"
+
+[paginationLabel]
+other = "Paginación"
+
+[paginationPrev]
+other = "Anterior"
+
+[paginationNext]
+other = "Siguiente"
+
+[postNavigation]
+other = "Más artículos"
+
+[newerPost]
+other = "Artículo más reciente"
+
+[olderPost]
+other = "Artículo anterior"
+
+[gettingThere]
+other = "Cómo llegar y accesibilidad"
+
+[wheelchairAccessible]
+other = "Accesible en silla de ruedas"
+
+[transit]
+other = "Transporte público"
+
+[parking]
+other = "Aparcamiento"
+
+[previewLabel]
+other = "Vista previa"
+
+[previewBanner]
+other = "Esta es una vista previa. Su contenido todavía no se ha publicado."

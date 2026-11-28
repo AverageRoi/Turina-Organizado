@@ -19,3 +19,9 @@ Siempre buscamos nuevas voces de todos los cursos que quieran hacerse oír y col
 ¡Escríbenos y organízate!
 
 {{< button url="mailto:representacionalumnosturina@gmail.com? subject=Quiero%20organizarme" label="Organízate" icon="fa-solid fa-users-line" >}}
+
+## Comparte tus ideas
+
+Propón mejoras para el instituto y apoya las ideas de la comunidad. Sin registro.
+
+{{< button url="/ideas/" label="Comparte tu idea y vota" icon="fa-solid fa-lightbulb" size="lg" >}}

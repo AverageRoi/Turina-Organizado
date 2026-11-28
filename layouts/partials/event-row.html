@@ -16,7 +16,7 @@
 <div class="g-event">
   <div class="g-event__date">
     <span class="g-event__dow">{{ .Date | time.Format "Mon" }}</span>
-    <span class="g-event__day">{{ .Date | time.Format "Jan 2" }}</span>
+    <span class="g-event__day">{{ .Date | time.Format "2 Jan" }}</span>
     {{ with .Params.time }}<span class="g-event__time">{{ . }}</span>{{ end }}
   </div>
   <div class="g-event__body">

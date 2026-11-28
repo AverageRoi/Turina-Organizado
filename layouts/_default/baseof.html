@@ -1,6 +1,6 @@
 {{- /* Popular base template */ -}}
 <!DOCTYPE html>
-<html lang="{{ site.Language.Lang | default "en" }}">
+<html lang="{{ site.Language.Lang | default "es" }}">
 <head>
   {{ partial "head.html" . }}
 </head>
@@ -23,5 +23,8 @@
       (resources.Get "js/copy-code.js")
       | resources.Concat "js/popular.js" | minify | fingerprint -}}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{ $worker := resources.Get "js/fallback-sw.js" | resources.ExecuteAsTemplate "sw.js" . }}
+  {{ $register := resources.Get "js/fallback-register.js" | minify | fingerprint }}
+  <script src="{{ $register.RelPermalink }}" integrity="{{ $register.Data.Integrity }}" data-worker="{{ $worker.RelPermalink }}" data-enabled="{{ site.Params.hosting.enableFallback }}" data-origin="{{ site.Params.hosting.primaryOrigin }}" defer></script>
 </body>
 </html>

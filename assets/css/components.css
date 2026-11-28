@@ -463,3 +463,11 @@ pre:hover .g-copy, .g-copy:focus-visible { opacity: 1; }
     transform: translateY(-3px);
     box-shadow: none;
 }
+
+/* Los enlaces del pie deben seguir siendo legibles sobre el fondo oscuro. */
+.g-footer__bottom a { color: var(--ink-200); }
+.g-footer__bottom a:hover { color: var(--white); text-decoration: underline; }
+.g-footer a:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
+
+/* Permite ajustar los avisos con textos largos en pantallas pequeñas. */
+:where(body:not(.is-home)) .g-callout__body { min-width: 0; overflow-wrap: anywhere; }

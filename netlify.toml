@@ -1,0 +1,15 @@
+[build]
+  command = 'hugo --gc --minify --cleanDestinationDir --baseURL "$URL"'
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.170.1"
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Los commits de votos no deben reconstruir ni desplegar la web.
+[context.ideas-data]
+  ignore = "exit 0"

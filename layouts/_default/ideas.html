@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{ partial "page-hero.html" (dict "eyebrow" .Params.eyebrow "title" .Title "lead" .Params.lead) }}
+{{ $css := resources.Get "css/ideas.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<section class="g-section g-bg-white">
+  <div class="g-container g-ideas" data-ideas data-endpoint="{{ "api/ideas" | relURL }}">
+    <div class="g-ideas__toolbar">
+      <div><h2>Las propuestas de la comunidad</h2><p>Apoya las que te gustaría hacer realidad.</p></div>
+      <label for="idea-sort">Ordenar por
+        <select id="idea-sort"><option value="votes">Más votadas</option><option value="newest">Más recientes</option></select>
+      </label>
+    </div>
+    <noscript><p>Activa JavaScript para consultar las ideas, enviar propuestas y votar.</p></noscript>
+    <details class="g-ideas__composer" id="proponer">
+      <summary><span>+ Proponer una idea</span><span class="g-ideas__hint">Sin registro</span></summary>
+    <form class="g-ideas__form" data-idea-form>
+      <fieldset disabled>
+        <legend>¿Qué mejorarías en el instituto?</legend>
+        <label for="idea-title">Título <span>(6–120 caracteres)</span></label>
+        <input id="idea-title" name="title" minlength="6" maxlength="120" placeholder="Por ejemplo, más sombra en el patio" required>
+        <label for="idea-description">Descripción <span>(20–2000 caracteres)</span></label>
+        <textarea id="idea-description" name="description" rows="3" minlength="20" maxlength="2000" placeholder="Cuenta qué propones y cómo ayudaría." required></textarea>
+        <div class="g-ideas__trap" aria-hidden="true">
+          <label for="idea-website">Deja este campo vacío</label>
+          <input id="idea-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="g-btn g-btn--primary" type="submit">Publicar idea</button>
+      </fieldset>
+    </form>
+      <p class="g-ideas__privacy">Una propuesta cada 24 h por navegador y conexión. Sé respetuoso y no incluyas datos personales. La organización puede retirar propuestas inapropiadas.</p>
+    </details>
+    <p class="g-ideas__privacy">Al apoyar o publicar se crea una cookie técnica para recordar tus apoyos y limitar abusos. <a href="{{ "privacidad/" | relURL }}">Privacidad y cookies</a>.</p>
+    <p class="g-ideas__status" data-ideas-status role="status" aria-live="polite">Cargando ideas…</p>
+    <button class="g-btn g-btn--outline" type="button" data-ideas-retry hidden>Volver a cargar</button>
+    <div class="g-stack" data-ideas-list aria-busy="true"></div>
+  </div>
+</section>
+{{ $js := resources.Get "js/ideas.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

@@ -1,4 +1,4 @@
-/* Popular: copy button on fenced code blocks. */
+/* Botón para copiar los bloques de código. */
 (function () {
   document.addEventListener("DOMContentLoaded", function () {
     if (!navigator.clipboard) return;
@@ -7,7 +7,7 @@
       var btn = document.createElement("button");
       btn.className = "g-copy";
       btn.type = "button";
-      btn.setAttribute("aria-label", document.body.getAttribute("data-copy-label") || "Copy code");
+      btn.setAttribute("aria-label", document.body.getAttribute("data-copy-label") || "Copiar código");
       btn.innerHTML = '<i class="fa-regular fa-copy" aria-hidden="true"></i>';
       btn.addEventListener("click", function () {
         navigator.clipboard.writeText(code.innerText).then(function () {

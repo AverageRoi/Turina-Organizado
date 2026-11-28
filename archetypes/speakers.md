@@ -1,10 +1,10 @@
 +++
 title = "{{ replace .Name "-" " " | title }}"
-eyebrow = "Speaker"
-role = ""              # e.g. "Quizmaster" or "Guest speaker"
+eyebrow = "Ponente"
+role = ""              # Por ejemplo: «Presentador» o «Ponente invitado»
 photo = "images/speaker.png"
-bio = ""               # short bio shown on cards and the profile hero
-website = ""           # optional personal site
+bio = ""               # Biografía breve para las tarjetas y la cabecera del perfil
+website = ""           # Web personal opcional
 
 # [[social]]
 #   label = "Mastodon"
@@ -13,5 +13,5 @@ website = ""           # optional personal site
 draft = true
 +++
 
-Optional longer bio: shown on the speaker's profile page, above the sessions
-they've led. Reference this profile from an event with `speakers = ["{{ .Name }}"]`.
+Biografía ampliada opcional: se muestra en el perfil, encima de sus sesiones.
+Referencia este perfil desde un evento con `speakers = ["{{ .Name }}"]`.

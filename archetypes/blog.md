@@ -1,13 +1,12 @@
 +++
 title = "{{ replace .Name "-" " " | title }}"
 date = {{ .Date }}
-author = ""
 description = ""
 image = ""
 tags = []
 draft = true
 
-# Optional speaker box shown under the post:
+# Ficha opcional del ponente debajo del artículo:
 # [speaker]
 #   name = ""
 #   title = ""
@@ -15,4 +14,4 @@ draft = true
 #   bio = ""
 +++
 
-Write your recap here.
+Escribe aquí la crónica.

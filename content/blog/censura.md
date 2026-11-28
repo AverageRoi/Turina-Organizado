@@ -1,7 +1,6 @@
 +++
 title = "Ante su censura, organización."
 date = 2026-11-20
-author = "Turina xLa Pública"
 description = "Zarzalejo nos censura, nostras respondemos."
 image = "images/ayuso-zarzalejo_15_1200x675.jpeg"
 tags = ["huelga-indefinida", "educacion-publica"]

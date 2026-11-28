@@ -1,8 +1,4 @@
-{{- /* iCalendar feed of events: upcoming plus the last 90 days. Every content
-     line is CRLF-terminated and folded at 75 octets by fold.html; text values
-     are escaped by ics-escape.html. DTSTART reuses parse-time.html so the feed
-     and the Event JSON-LD never disagree about start times. */ -}}
-{{- $dur := 120 -}}{{- with site.Params.events }}{{ with .defaultDurationMinutes }}{{ $dur = . }}{{ end }}{{ end -}}
+{{- /* Calendario con horas UTC, finales explícitos y saltos de línea iCalendar. */ -}}
 {{- $cutoff := now.AddDate 0 0 -90 -}}
 {{- $events := (where (where site.RegularPages "Section" "events") "Date" ">=" $cutoff).ByDate -}}
 {{- partial "fold.html" (printf "BEGIN:VCALENDAR") -}}
@@ -10,24 +6,19 @@
 {{- partial "fold.html" (printf "PRODID:-//%s//Popular theme//EN" (partial "ics-escape.html" site.Title)) -}}
 {{- partial "fold.html" "CALSCALE:GREGORIAN" -}}
 {{- partial "fold.html" "METHOD:PUBLISH" -}}
-{{- partial "fold.html" (printf "X-WR-CALNAME:%s events" (partial "ics-escape.html" site.Title)) -}}
+{{- partial "fold.html" (printf "X-WR-CALNAME:Eventos de %s" (partial "ics-escape.html" site.Title)) -}}
 {{- /* Subscription refresh hints (RFC 7986 + the Apple/Outlook legacy twin).
      Google Calendar ignores both and polls on its own schedule. */ -}}
 {{- partial "fold.html" "REFRESH-INTERVAL;VALUE=DURATION:PT12H" -}}
 {{- partial "fold.html" "X-PUBLISHED-TTL:PT12H" -}}
 {{- range $events -}}
-{{- $hm := partial "parse-time.html" .Params.time -}}
+{{- $times := partial "event-times.html" . -}}
 {{- partial "fold.html" "BEGIN:VEVENT" -}}
 {{- partial "fold.html" (printf "UID:%s" .Permalink) -}}
 {{- partial "fold.html" (printf "DTSTAMP:%s" (now.UTC.Format "20060102T150405Z")) -}}
-{{- if $hm -}}
-{{- $start := printf "%s%s00" (.Date.Format "20060102T") (replaceRE ":" "" $hm) -}}
-{{- partial "fold.html" (printf "DTSTART:%s" $start) -}}
-{{- /* DTEND = midnight + (parsed minutes + duration), version-safe Duration. */ -}}
-{{- $parts := split $hm ":" -}}
-{{- $mins := add (mul (int (index $parts 0)) 60) (int (index $parts 1)) -}}
-{{- $endT := (.Date.Add (time.ParseDuration (printf "%dm" (add $mins $dur)))).Format "20060102T150405" -}}
-{{- partial "fold.html" (printf "DTEND:%s" $endT) -}}
+{{- if $times.start -}}
+{{- partial "fold.html" (printf "DTSTART:%s" ($times.start.UTC.Format "20060102T150405Z")) -}}
+{{- partial "fold.html" (printf "DTEND:%s" ($times.end.UTC.Format "20060102T150405Z")) -}}
 {{- else -}}
 {{- partial "fold.html" (printf "DTSTART;VALUE=DATE:%s" (.Date.Format "20060102")) -}}
 {{- end -}}

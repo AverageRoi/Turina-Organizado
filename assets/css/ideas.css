@@ -1,0 +1,53 @@
+/* Estilos del tablón y su resumen en la portada. */
+.g-ideas { max-width: 60rem; }
+.g-ideas__form { padding: 0 1.25rem 1rem; }
+.g-ideas fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.g-ideas legend { font-size: var(--text-lg); font-weight: 600; color: var(--text-strong); margin-bottom: 1rem; }
+.g-ideas label { display: block; font-weight: 600; margin-bottom: .4rem; }
+.g-ideas label span { font-weight: 400; font-size: var(--text-sm); }
+.g-ideas input, .g-ideas textarea, .g-ideas select { font: inherit; color: var(--text-body); background: var(--surface-card); border: 1px solid var(--text-muted); border-radius: var(--radius-sm); padding: .65rem; max-width: 100%; }
+.g-ideas input, .g-ideas textarea { display: block; width: 100%; margin-bottom: 1rem; }
+.g-ideas textarea { resize: vertical; }
+.g-ideas button { white-space: normal; }
+.g-ideas button:disabled { opacity: .65; cursor: wait; }
+.g-ideas__trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.g-ideas__toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.g-ideas__toolbar h2 { margin: 0; }
+.g-ideas__toolbar label { margin: 0; }
+.g-ideas__status { margin: 1rem 0; }
+.g-ideas__status.is-error { color: #a01023; }
+.g-ideas__card { background: var(--surface-card); box-shadow: var(--shadow-sm); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-4); }
+.g-ideas__card h3, .g-ideas__description { overflow-wrap: anywhere; }
+.g-ideas__description { white-space: pre-wrap; }
+.g-ideas__meta { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+.g-ideas__meta time { color: var(--text-muted); font-size: var(--text-sm); }
+.g-ideas [hidden] { display: none; }
+
+.g-ideas__toolbar p { margin: .5rem 0 0; color: var(--text-muted); }
+.g-ideas__composer { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-tertiary); margin-bottom: 1rem; }
+.g-ideas__composer summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: 1rem 1.25rem; cursor: pointer; font-weight: 600; color: var(--text-strong); }
+.g-ideas__composer summary::marker { content: ""; }
+.g-ideas__composer summary::-webkit-details-marker { display: none; }
+.g-ideas__composer summary:hover { text-decoration: underline; }
+.g-ideas__hint, .g-ideas__privacy { font-size: var(--text-sm); font-weight: 400; color: var(--text-muted); }
+.g-ideas__composer > .g-ideas__privacy { margin: 0; padding: 0 1.25rem 1.25rem; }
+.g-ideas__status:empty { display: none; }
+.g-ideas__card h3 { margin: 0 0 .75rem; font-size: var(--text-xl); }
+.g-ideas__card .g-ideas__meta { margin-top: auto; }
+.g-ideas--home { max-width: var(--container-max, 1200px); }
+.g-ideas__preview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.g-ideas__preview .g-ideas__card { display: flex; flex-direction: column; padding: 1.5rem; }
+.g-ideas__preview .g-ideas__description { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.g-ideas :is(input, textarea, select, button, summary, a):focus-visible { outline: 2px solid var(--text-strong); outline-offset: 3px; }
+@media (max-width: 800px) {
+  .g-ideas__preview { grid-template-columns: 1fr; }
+  .g-ideas__toolbar { align-items: flex-start; }
+}
+
+/* Flecha y contador de apoyo; el estado activo también se indica con texto. */
+.g-ideas__upvote { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 48px; padding: .55rem 1rem; border: 2px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--surface-card); color: var(--text-strong); font: inherit; font-weight: 600; cursor: pointer; }
+.g-ideas__upvote-arrow { font-size: 1.65rem; line-height: 1; font-weight: 800; }
+.g-ideas__upvote strong { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.g-ideas__upvote:hover { border-color: var(--color-secondary); background: var(--surface-tertiary); }
+.g-ideas__upvote[aria-pressed="true"] { border-color: var(--color-secondary); background: var(--color-secondary); color: var(--text-strong); }
+.g-ideas__upvote[aria-pressed="true"]:hover { border-color: var(--text-strong); }

@@ -2,7 +2,7 @@
 title = "Casa"
 
 [hero]
-  eyebrow = "Para tod@s"
+  eyebrow = "De tod@s para tod@s"
   title = "Una organización de activismo estudiantil"
   lead = "Mira lo que estamos haciendo ahora"
   image = "images/hero.png"

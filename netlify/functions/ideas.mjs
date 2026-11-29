@@ -1,6 +1,6 @@
 import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
 import { Buffer } from 'node:buffer';
-import blockedWords from '../../ideas/blocked-words.json' with { type: 'json' };
+import blockedWords from '../../ideas/blocked-words.mjs';
 
 // Límites de propuesta. Se aplican sin JS.
 const MAX_BODY = 8192;

@@ -1,4 +1,5 @@
-[
+// Añade una palabra o frase por línea, entre comillas y separada por comas.
+export default [
   "casino online",
   "compra seguidores",
   "gana dinero rápido",
@@ -53,4 +54,4 @@
   "shit",
   "bitch",
   "asshole"
-]
+];

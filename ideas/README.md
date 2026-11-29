@@ -59,8 +59,9 @@ para no conservar las rutas retiradas de organizadores y autores.
 
 ## Palabras bloqueadas
 
-Edita **`ideas/blocked-words.json`** en `main`: una palabra o frase por línea, entre
-comillas, separadas por comas. Incluye expresiones de spam, palabrotas e insultos; adapta
+Edita **`ideas/blocked-words.mjs`** en `main`: una palabra o frase por línea, entre
+comillas, separadas por comas. Mantén `export default [` al principio y `];` al final.
+Incluye expresiones de spam, palabrotas e insultos; adapta
 la lista a las normas de la organización. Se aplica tras el siguiente despliegue.
 
 El servidor ignora mayúsculas, acentos, espacios, signos, caracteres invisibles,

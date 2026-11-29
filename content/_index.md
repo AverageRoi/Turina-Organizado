@@ -20,11 +20,11 @@ title = "Casa"
   value = "2024"
   label = "fundación del grupo"
 [[stats]]
-  value = "Todos"
-  label = "son bienvenidos"
+  value = "Tod@s"
+  label = "son bienvenid@s"
 [[stats]]
   value = "Lucha"
-  label = "por un futuro mejor"
+  label = "por tu futuro"
 [[stats]]
   value = "Educación"
   label = "pública y de calidad"
@@ -37,7 +37,7 @@ title = "Casa"
 [[features]]
   icon = "fa-solid fa-book"
   title = "Educación Pública"
-  body = "Defendemos la educación pública, la educación de todos. Contra los recortes, la infrafinanciación y el desprecio de los servicios públicos: organización."
+  body = "Defendemos la educación pública, la educación de tod@s para tod@s. Contra los recortes, la infrafinanciación y el desprecio de los servicios públicos: organización."
 [[features]]
   icon = "fa-solid fa-comments"
   title = "Lucha Asamblearia"

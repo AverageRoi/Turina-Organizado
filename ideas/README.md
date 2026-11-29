@@ -25,7 +25,10 @@ comunes a ambos alojamientos.
    también omite las compilaciones de `ideas-data`. Los commits de votos incluyen
    `[skip ci]` como protección adicional.
 4. Configura estas variables de **producción** en ambos proveedores. En Netlify
-   necesitan alcance **Functions**; en Cloudflare, son variables/secretos de Pages:
+   se añaden en el panel con alcance **Functions** (o todos los alcances si no
+   permite elegir). En Cloudflare, las variables de texto se definen en
+   [`wrangler.toml`](../wrangler.toml); solo `GITHUB_TOKEN` y `COOKIE_SECRET` se
+   añaden como secretos en **Settings → Variables and Secrets → Production**:
 
    | Variable | Valor |
    |---|---|
@@ -34,6 +37,12 @@ comunes a ambos alojamientos.
    | `IDEAS_BRANCH` | `ideas-data` |
    | `SITE_ORIGIN` | `https://turinaxlapublica.org` en Cloudflare; `https://turinaxlapublica.netlify.app` en Netlify |
    | `COOKIE_SECRET` | Secreto aleatorio de al menos 32 caracteres; marcar como secreto |
+
+   Pages usa `wrangler.toml` como fuente de configuración. También están fijados
+   ahí `HUGO_VERSION` y `NODE_VERSION`; no basta con añadir las variables de texto
+   al panel. Por ahora `SITE_ORIGIN` apunta a `https://turina-organizado.pages.dev`
+   para probar el despliegue. Al activar el dominio propio, cambia ese valor en
+   `wrangler.toml` a `https://turinaxlapublica.org` y vuelve a desplegar.
 
    Genera el secreto con `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`.
    No añadas los secretos a Hugo, Markdown, JavaScript público ni Git.

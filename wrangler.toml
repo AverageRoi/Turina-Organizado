@@ -2,3 +2,12 @@ name = "turina-organizado"
 pages_build_output_dir = "public"
 compatibility_date = "2026-11-28"
 compatibility_flags = ["nodejs_compat"]
+
+# Pages lee de aquí las variables de texto. Los secretos se guardan en el panel.
+[vars]
+HUGO_VERSION = "0.170.1"
+NODE_VERSION = "22"
+IDEAS_REPOSITORY = "AverageRoi/Turina-Organizado"
+IDEAS_BRANCH = "ideas-data"
+# Al activar el dominio propio, cambiar por https://turinaxlapublica.org.
+SITE_ORIGIN = "https://turina-organizado.pages.dev"

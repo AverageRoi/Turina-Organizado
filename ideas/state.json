@@ -1,4 +1,27 @@
 {
-  "ideas": [],
-  "rates": {}
+  "ideas": [
+    {
+      "id": "0af60102-f951-4f0f-a4cf-bfe481695fb9",
+      "title": "Test ojenfoinew",
+      "description": "oewnfioewnfoinweiofnewiof",
+      "createdAt": "2026-11-29T19:14:03.467Z",
+      "voters": []
+    }
+  ],
+  "rates": {
+    "K0glUrn-NVLEltqCGKQNpywotGctzD5G4vT6zN-q2ks": {
+      "expires": 1796066043467
+    },
+    "Gjezx7UEvdcDJXzJ54RtiNdjqtBjMskAFrHVvgoBolc": {
+      "expires": 1796066043467
+    },
+    "ETOTmxmZZavDFdCDD9_lDsljxWXbcdC04rHCjVKf-4o": {
+      "count": 1,
+      "expires": 1795982400000
+    },
+    "b0-h85rjw5nFrBs1XqphK2yOgZzsJQ97OuLW8AQpi-8": {
+      "count": 1,
+      "expires": 1795982400000
+    }
+  }
 }

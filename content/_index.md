@@ -57,7 +57,7 @@ title = "Casa"
   role = "El inicio de todo."
 [[testimonials]]
   quote = "Huelga Docente Indefinida. Luchamos junto a nuestros profes por una educación pública, con campañas de visibilidad, recaudación y acciones organizadas."
-  name = "14/10/2026-¿?"
+  name = "Desde el 14/10/2026"
   role = "¡LA HUELGA SIGUE!"
 [[testimonials]]
   quote = "Huelga General. Participamos junto a los centros del barrio, porque sin vivienda no hay educación. No queremos elegir entre vivir bajo techo o estudiar."

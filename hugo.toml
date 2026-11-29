@@ -87,6 +87,10 @@ buildFuture = true
     label = "Email"
     icon  = "fa-solid fa-envelope"
     url   = "mailto:asamblea@turinaxlapublica.org"
+  [[params.social]]
+    label = "GitHub"
+    icon  = "fa-brands fa-github"
+    url   = "https://github.com/AverageRoi/Turina-Organizado"
 
   [params.footer]
     [[params.footer.columns]]

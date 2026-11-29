@@ -4,7 +4,7 @@
 
 <h1 align="center">Turina Organizado</h1>
 
-<p align="center"><strong>La web de la organización estudiantil del IES Joaquín Turina</strong></p>
+<p align="center"><strong>La [web](https://turinaxlapublica.org/) de la organización estudiantil del IES Joaquín Turina</strong></p>
 
 ## Sobre el proyecto
 

@@ -1,31 +1,32 @@
 +++
-title = "Sobre nosotros"
-eyebrow = "Turina Organizado"
-lead = "Organización estudiantil del IES Joaquín Turina en defensa de la educación pública y los derechos del alumnado."
+title = "Sobre Nosotros"
+eyebrow = "Turina xLa Pública"
+lead = "Una organización de activismo estudiantil."
 +++
 
-## Quiénes somos
+#### *Esta página está gestionada integralmente por estudiantes del centro, para contactar con la asamblea de docentes, escribe a [docentes@turinaxlapublica.org](mailto:docentes@turinaxlapublica.org)*.
 
-**Turina Organizado, también conocido como Turina xLa Pública, es una iniciativa de organización estudiantil del IES Joaquín Turina.** Nacimos durante la huelga educativa de mayo de 2024, cuando comenzamos a reunirnos en asambleas y a organizar movilizaciones en defensa de la educación pública.
+## Organización estudiantil: asamblearia y centro a centro
 
-Queremos que el alumnado tenga voz y capacidad de actuar sobre lo que ocurre en su centro. Compartimos la defensa de la educación pública con docentes, familias y el resto de la comunidad educativa.
+Somos una asamablea estudiantil. Eso es lo que diferencia nuestra lucha de las últimas corrientes que buscan organizar al estudiantado sin el estudiantado. Nosotros nos oponemos rotundamente a ello y defendemos que esta es la única manera de que el alumnado pueda alzar su voz: organizarse en su centro.
 
-## Qué defendemos
+Por ello, creamos la primera asamblea estudiantil del Turina: "Turina xLa Pública", bajo la convicción de que todos los centros de la comunidad de madrid deben organizarse para defender unos derechos que hoy peligran más que nunca.
 
-Defendemos una educación pública y de calidad, frente a los recortes y la falta de financiación. Nuestro programa también recoge la igualdad de oportunidades, el feminismo, el acceso a la vivienda y la atención pública a la salud mental como cuestiones que afectan a la vida y los derechos del estudiantado.
+## Nuestro eje central: la educación pública
 
-Nos organizamos para hacer visibles estas reivindicaciones mediante asambleas, campañas y movilizaciones. Puedes conocer nuestras posiciones y propuestas en el [programa de la asamblea](/handbook/), que está en revisión, y seguir nuestras acciones en el [blog](/blog/).
+Ante las sucesivas políticas de recorte, infrafinanciación y desprecio a la educación pública, defendemos una educación que tenga en cuenta a todo el estudiantado: abierta, inclusiva, pública y de calidad. 
+
+## Estudiantes por la igualdad
+
+Defendemos que es imposible entender la educación sin abordar las desigualdades de todo tipo entre el alumnado. Por ello, defendemos una educación feminista, la igualdad de oportunidades en el acceso a la educación, el derecho a una vivienda asequible y estable y el derecho al acceso a ayuda en materia de salud mental. 
 
 ## Cómo nos organizamos
 
-La asamblea es nuestro espacio de debate, propuestas y decisiones. Buscamos consensos y tomamos las decisiones mediante votaciones por mayoría simple. Repartimos tareas y responsabilidades para llevar a la práctica lo acordado.
+En asambleas periódicas convocadas por cualquier miembro de la misma y a través de grupos de difusión. 
 
-Cualquier alumno o alumna del centro puede incorporarse a la asamblea manifestándolo durante una reunión. No pertenecemos al Sindicato de Estudiantes ni estamos afiliados a ninguna militancia política particular, tal como recoge nuestro programa.
+No contamos con juntas directivas, ni nadie está por encima de nadie en la asamblea. Sí contamos con un Grupo de Trabajo Permanente que lleva a cabo aquellas tareas de mantenimiento de la asamblea: como la portavocía, secretaría, redes y comunicación e información y web.
 
-## Participa
+## ¿Dudas?
 
-Puedes acercarte a una asamblea, colaborar en las acciones o aportar propuestas. Consulta el [calendario](/events/) para conocer las próximas convocatorias y el [tablón de ideas](/ideas/) para compartir mejoras para el instituto y apoyar las de tus compañeros y compañeras.
-
-Si tienes dudas o quieres colaborar, encontrarás nuestro contacto en la página de participación.
-
-{{< button url="/get-involved/" label="Únete a la asamblea" icon="fa-solid fa-users-line" >}}
+- [Pídenos toda la info o consulta cómo unirte a la asamblea](/get-involved/)
+- [Consulta nuestro programa](/handbook/)

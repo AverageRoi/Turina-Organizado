@@ -2,7 +2,7 @@ baseURL = "https://turinaxlapublica.org/"
 enableRobotsTXT = true
 defaultContentLanguage = "es"
 locale = "es-ES"
-title = "Turina Organizado"
+title = "Turina xLa Pública"
 # Los eventos futuros deben aparecer en el calendario.
 buildFuture = true
 
@@ -17,12 +17,7 @@ buildFuture = true
   unsafe = true
 
 [[menu.main]]
-  name = "Información"
-  url = "/about/"
-  weight = 10
-[[menu.main]]
-  name = "Conócenos"
-  parent = "Información"
+  name = "Sobre nosotrxs"
   url = "/about/"
   weight = 10
 [[menu.main]]
@@ -42,11 +37,11 @@ buildFuture = true
   popularVersion = "0.14.2"
   tagline = "Una organización de activismo estudiantil"
   description = "Una organización de activismo estudiantil."
-  brandName = "Turina Organizado"
+  brandName = "Turina xLa Pública"
   brandSub = ""
   logo = "images/logo.png"
   ogImage = "images/hero.png"
-  landAcknowledgement = "Bienvenido a la web del Turina Organizado"
+  landAcknowledgement = "Bienvenido a la web del Turina xLa Pública"
 
   [params.hosting]
     primaryOrigin = "https://turinaxlapublica.org"
@@ -81,13 +76,17 @@ buildFuture = true
     label = "Organízate"
 
   [[params.social]]
+    label = "Instagram"
+    icon  = "fa-brands fa-instagram"
+    url   = "https://www.instagram.com/turinaxlapublica?jplx=MW8wOGl2cDNqOHQyMA=="
+  [[params.social]]
     label = "RSS"
     icon  = "fa-solid fa-rss"
     url   = "/blog/index.xml"
   [[params.social]]
     label = "Email"
     icon  = "fa-solid fa-envelope"
-    url   = "mailto:representacionalumnosturina@gmail.com"
+    url   = "mailto:asamblea@turinaxlapublica.org"
 
   [params.footer]
     [[params.footer.columns]]

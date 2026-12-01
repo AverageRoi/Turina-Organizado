@@ -13,7 +13,7 @@ checkin = ""
 rsvp = "/get-involved/"
 +++
 
-![Asamblea abierta por la educación el 04/12/2026](/static/images/asamblea4-12-26.png)
+![Asamblea abierta por la educación el 04/12/2026](images/asamblea4-12-26.png)
 Es el momento de organizarse. Ven a la asamblea el viernes en el recreo.
 
 Únete. Es el momento.

@@ -2,12 +2,12 @@
 title = "Huelga indefinida en educación"
 date = 2026-10-14
 description = "Arranca la huelga indefinida por la educación pública."
-image = "images/huelga-general.png"
+image = "images/logo.png"
 tags = ["huelga-indefinida", "educacion-publica"]
 +++
 
 ## Arranca la huelga indefinida en educación.
-Tras meses de organización, asambleas y presiones, hemos llegado a la huelga general más preparados que nunca.
+Tras meses de organización, asambleas y presiones, hemos llegado a la huelga indefinida más preparados que nunca.
 
 Docentes y estudiantes del Turina participan en las convocatorias, con piquetes en el centro desde las 8 am; y en los centros de educación primaria del barrio, posteriormente.
 

@@ -49,7 +49,7 @@ Podrá ser vetado de la asamblea si así lo decide la misma quien:
 
 ## Valores de la asamblea
 
-**Nuesta principal reivindicación es la defensa de la educación pública, en todas sus etapas, especialmente de los derechos del alumnado obrero y nuestro centro. [Consulta nuestras demandas aquí]()**
+**Nuestra principal reivindicación es la defensa de la educación pública, en todas sus etapas, especialmente de los derechos del alumnado obrero y nuestro centro. [Consulta nuestras demandas aquí]()**
 
 **Igualdad de oportunidades:** entendemos la educación de calidad como la única vía para que el alumnado acceda a las mismas oportunidades, por ello, la educación debe garantizar la igualdad de oportunidades del alumnado y la infancia.
 

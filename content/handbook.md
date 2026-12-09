@@ -3,7 +3,7 @@ title = "Programa"
 type = "docs"
 weight = 10
 eyebrow = "Programa de la Asamblea"
-lead = "Principios, guía de actividad y estatutos de la asamblea. | PROVISIONAL"
+lead = "Principios, guía de actividad y estatutos de la asamblea. | 04/12/2026"
 +++
 
 ## Qué es la asamblea de Turina xLa Pública
@@ -20,15 +20,17 @@ Nos repartimos roles y responsabilidades para llevar a cabo tareas y acciones co
 
 ## Cómo se conforman las asambleas
 
-Pueden decidir todas las asambleas anunciadas por todos los canales de difusión de "Turina xLa Pública" con, al menos, 24 horas de antelación, así como las que tengan suficientes miembros como para considerarse representativas del alumnado (~5%, ahora mismo).
+Pueden decidir todas las asambleas anunciadas por todos los canales de difusión de "Turina xLa Pública" con al menos 24 horas de antelación y con una jornada lectiva comprendida en ese periodo, así como las que tengan suficientes miembros como para considerarse representativas del alumnado (~5%, ahora mismo).
 
 La asamblea toma todas las decisiones mediante votaciones por mayoría simple, buscando siempre consensos en los puntos que presenten disputas. 
+
+También serán validas las votaciones telemáticas accesibles por todos los miembros durante al menos 24 horas, con una jornada lectiva comprendida en el periodo de votación. Se contabilizarán únicamente aquellos votos de los miembros de la asamblea. 
 
 ## Involucración y contacto con otras asambleas y organizaciones
 
 La asamblea mantendrá una estrecha relación con la comunidad educativa del centro, la representación del  alumnado en el Consejo Escolar, la Junta de Delegados y Delegadas y la Asociación de Madres y Padres del Alumnado del Turina. 
 
-Además, buscaremos (durante este periodo de movilización) obtener una representación justa y proporcional en la asamblea docente del turina, a fin de materializar un frente unido.
+Además, se buscará (durante este periodo de movilización) obtener una representación justa y proporcional en la asamblea docente del Turina, a fin de materializar un frente unido.
 
 Se buscará mantener contacto puntual con asambleas, como las del Fortuny o el Beatriz Galindo, o federaciones de asambleas, como el Frente de Estudiantes. 
 
@@ -38,7 +40,7 @@ No pertenecemos al Sindicato de Estudiantes ni estamos afiliados con ninguna mil
 
 ## Pertenencia a la asamblea
 
-Obtiene la condición de miembro de la asamblea cualquier alumno o alumna del centro que así lo manifieste durante la asistencia a una reunión de la asamblea.
+Obtiene la condición de miembro de la asamblea cualquier alumno o alumna del centro que así lo manifieste durante una reunión de la asamblea.
 
 Solamente podrán votar en la asamblea los miembros de la misma. Además, se buscará asignar tareas y mayores responsabilidades a aquellos miembros que lleven más tiempo.
 
@@ -49,7 +51,7 @@ Podrá ser vetado de la asamblea si así lo decide la misma quien:
 
 ## Valores de la asamblea
 
-**Nuesta principal reivindicación es la defensa de la educación pública, en todas sus etapas, especialmente de los derechos del alumnado obrero y nuestro centro. [Consulta nuestras demandas aquí]()**
+**Nuesta principal reivindicación es la defensa de la educación pública, en todas sus etapas, especialmente de los derechos del alumnado y nuestro centro. [Consulta nuestras demandas aquí](https://drive.google.com/file/d/1tAcF2Plx4-wauDrkyc15j85IEc5mghQf/view?pli=1)**
 
 **Igualdad de oportunidades:** entendemos la educación de calidad como la única vía para que el alumnado acceda a las mismas oportunidades, por ello, la educación debe garantizar la igualdad de oportunidades del alumnado y la infancia.
 
@@ -76,3 +78,5 @@ Se conformará un grupo permanente de trabajo con capacidad ejecutiva para parti
 ## Renovación de estos estatutos
 
 Estos estatutos son susceptibles de ser alterados a propuesta de cualquier miembro de la asamblea durante una reunión, sometiéndose ese cambio a votación en la siguiente. 
+
+Los presentes estatutos han sido aprobados por unanimidad el día 4 de diciembre de 2026, publicándose el día 9 del mismo mes. 
